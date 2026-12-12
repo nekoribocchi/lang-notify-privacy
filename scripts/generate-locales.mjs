@@ -1,3 +1,4 @@
+import { documents } from "../src/premium-pages.js";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,8 +12,12 @@ const privacyTemplate = await readFile(resolve(projectRoot, "src/templates/priva
 for (const locale of localeOrder) {
   const text = translations[locale];
   const route = locale === "en" ? "" : `${localePath(locale)}/`;
-  const accountPage = renderAccountPage(accountTemplate, locale, text);
-  const privacyPage = renderPrivacyPage(privacyTemplate, locale, text);
+  const pages = documents[locale];
+  const prefix = "./";
+  const links = `<a href="${prefix}terms.html">${pages.terms.title}</a><a href="${prefix}support.html">${pages.support.title}</a>`;
+  const withLinks = html => html.replace('<a id="footer-contact"', links + '<a id="footer-contact"');
+  const accountPage = withLinks(renderAccountPage(accountTemplate, locale, text));
+  const privacyPage = withLinks(renderPrivacyPage(privacyTemplate, locale, text));
   await writePage(resolve(projectRoot, `${route}index.html`), accountPage);
   await writePage(resolve(projectRoot, `${route}privacy.html`), privacyPage);
 }
@@ -144,4 +149,88 @@ function escapeAttribute(value) {
 async function writePage(path, contents) {
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, contents);
+}
+
+
+const supportEmail = "nekoribocchi@gmail.com";
+
+for (const [lang, pages] of Object.entries(documents)) {
+  const { labels, quota, support, terms } = pages;
+  const route = lang === "en" ? "" : localePath(lang);
+  const text = translations[lang];
+  const actions = {
+    subscriptions: ["https://play.google.com/store/account/subscriptions", labels.subscriptions],
+    refunds: ["https://support.google.com/googleplay/answer/2479637?hl=" + lang, labels.refunds],
+    account: ["./?lang=" + localePath(lang), text.account],
+    privacy: ["./privacy.html?lang=" + localePath(lang), text.privacy],
+  };
+  const actionLink = key => {
+    const [url, label] = actions[key];
+    return `<a href="${escapeAttribute(url)}">${escapeHtml(label)}</a>`;
+  };
+  for (const [name, page] of Object.entries({ support, terms })) {
+    const languages = localeOrder.map(code => {
+      const prefix = lang === "en" ? "./" : "../";
+      const target = code === "en" ? "" : localePath(code) + "/";
+      const current = code === lang ? ' aria-current="page"' : "";
+      return `<a href="${prefix}${target}${name}.html" hreflang="${code}" lang="${code}" dir="${translations[code].dir}"${current}>${escapeHtml(translations[code].name)}</a>`;
+    }).join("");
+    const help = name === "support";
+    const subject = page.title;
+    const template = labels.template.join("\r\n\r\n") + "\r\n";
+    const mailto = "mailto:" + supportEmail + "?subject=" + encodeURIComponent("Lang Notify — " + subject)
+      + (help ? "&body=" + encodeURIComponent(template) : "");
+    const content = page.sections.map(([id, title, copy, action], index) => {
+      const body = `<p>${escapeHtml(copy)}</p>${id === "translation" ? `<p>${escapeHtml(quota)}</p>` : ""}${action ? actionLink(action) : ""}`;
+      return help
+        ? `<details id="${id}"><summary>${escapeHtml(title)}</summary><div>${body}</div></details>`
+        : `<section id="${id}"><h2><span>${String(index + 1).padStart(2, "0")}</span>${escapeHtml(title)}</h2>${body}</section>`;
+    }).join("\n");
+    const jump = help
+      ? `<a class="jump" href="#contact">${escapeHtml(labels.email)} ↓</a>`
+      : `<details class="contents"><summary>${escapeHtml(labels.contents)}</summary><ol>${page.sections.map(([id, title]) =>
+          `<li><a href="#${id}">${escapeHtml(title)}</a></li>`).join("")}</ol></details>`;
+    const html = `<!doctype html>
+<html lang="${lang}" dir="${text.dir}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="${escapeAttribute(page.intro)}">
+  <title>${escapeHtml(page.title)} | Lang Notify</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<div class="page-shell guide" id="top">
+  <header class="topbar">
+    <a class="brand" href="./support.html">LANG NOTIFY</a>
+    <details class="guide-languages">
+      <summary aria-label="${escapeAttribute(text.languageLabel)}">${escapeHtml(text.name)}</summary>
+      <nav aria-label="${escapeAttribute(text.languageLabel)}">${languages}</nav>
+    </details>
+  </header>
+  <main class="policy">
+    <h1>${escapeHtml(page.title)}</h1>
+    ${help ? "" : `<p class="updated">${escapeHtml(text.updated)}</p>`}
+    <p>${escapeHtml(page.intro)}</p>
+    ${jump}
+    ${help ? `<h2>${escapeHtml(labels.faq)}</h2>` : ""}
+    ${content}
+    <section class="policy-box" id="contact">
+      <h2>${escapeHtml(text.contact)}</h2>
+      <p>${escapeHtml(help ? labels.guidance : labels.questions)}</p>
+      <a class="email" dir="ltr" href="${escapeAttribute(mailto)}">${supportEmail} <span aria-hidden="true">↗</span></a>
+    </section>
+    <a class="jump" href="#top">${escapeHtml(labels.top)} ↑</a>
+  </main>
+  <footer><nav>
+    <a href="./terms.html"${help ? "" : ' aria-current="page"'}>${escapeHtml(pages.terms.title)}</a>
+    <a href="./support.html"${help ? ' aria-current="page"' : ""}>${escapeHtml(pages.support.title)}</a>
+    ${actionLink("privacy")}
+    ${actionLink("account")}
+  </nav></footer>
+</div>
+</body>
+</html>`;
+    await writePage(resolve(projectRoot, route, name + ".html"), html);
+  }
 }

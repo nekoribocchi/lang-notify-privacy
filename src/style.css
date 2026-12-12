@@ -326,6 +326,7 @@ footer {
 }
 
 footer nav {
+  flex-wrap: wrap;
   display: flex;
   gap: 20px;
 }
@@ -507,4 +508,191 @@ noscript {
   .policy h2 {
     font-size: 20px;
   }
+}
+
+/* Support and terms use the same light/dark tokens as the privacy page. */
+.guide {
+  max-width: 804px;
+  overflow-wrap: anywhere;
+}
+
+.guide .brand {
+  letter-spacing: 0.09em;
+}
+
+.guide .policy {
+  padding-block: clamp(32px, 7vw, 64px);
+}
+
+.guide h1 {
+  margin: 0;
+  font-size: clamp(26px, 6vw, 40px);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.guide .policy p,
+.guide .policy li,
+.guide .policy a {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.guide .policy .updated {
+  margin-top: 8px;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.guide .policy .jump {
+  display: inline-block;
+  padding: 8px 0;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.guide .policy details {
+  border-bottom: 1px solid var(--border);
+}
+
+.guide .policy details:first-of-type {
+  border-top: 1px solid var(--border);
+}
+
+.guide summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  padding: 18px 2px;
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.guide summary::-webkit-details-marker {
+  display: none;
+}
+
+.guide summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  flex: none;
+  border: solid var(--text-secondary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.guide details[open] summary::after {
+  transform: rotate(225deg);
+}
+
+.guide summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.guide details div {
+  padding: 0 8px 20px 2px;
+}
+
+.guide details p,
+.guide .contents ol {
+  margin: 0;
+}
+
+.guide details div a {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.guide .contents {
+  margin-block: 28px;
+}
+
+.guide .contents ol {
+  padding: 0 0 16px 28px;
+}
+
+.guide .contents a {
+  display: inline-block;
+  padding: 5px 0;
+}
+
+.guide h2 span {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+  margin-inline-end: 14px;
+}
+
+.guide .policy-box {
+  margin: 40px 0 20px;
+  padding: clamp(16px, 4vw, 28px);
+}
+
+.guide .policy-box h2 {
+  margin-top: 0;
+}
+
+.guide .policy .email {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 100%;
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--inverse-background);
+  color: var(--inverse-text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.guide .policy .email:hover {
+  text-decoration: underline;
+}
+
+.guide footer nav {
+  align-items: flex-start;
+}
+
+.guide-languages {
+  position: relative;
+}
+
+.guide-languages summary {
+  font-size: 0.9375rem;
+}
+
+.guide-languages nav {
+  position: absolute;
+  z-index: 1;
+  inset-inline-end: 0;
+  width: min(220px, 80vw);
+  max-height: 60vh;
+  overflow-y: auto;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 12%);
+}
+
+.guide-languages a {
+  display: block;
+  padding: 14px 18px;
+}
+
+.guide-languages a:is(:hover, :focus-visible, [aria-current]) {
+  background: var(--surface-variant);
+  color: var(--text-primary);
+}
+
+.guide details p + p {
+  margin-top: 12px;
 }

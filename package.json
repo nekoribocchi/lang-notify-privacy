@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "node scripts/generate-locales.mjs && vite build",
-    "test": "node --test tests/*.test.js"
+    "build": "node scripts/generate-locales.mjs && vite build && node scripts/attach-disclosure.mjs",
+    "test": "node --test tests/*.test.js",
+    "preview:guides": "node scripts/preview-guides.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.117.2"
