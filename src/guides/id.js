@@ -1,5 +1,5 @@
 export default {
-  quota: "Paket gratis mencakup hingga 50 terjemahan per hari selama 5 hari pertama termasuk hari pemasangan, lalu 5 per hari mulai hari ke-6. Kuota diatur ulang tengah malam waktu Jepang (JST).",
+  quota: "Paket gratis mencakup hingga 30 terjemahan per hari selama 7 hari pertama termasuk hari pemasangan, lalu 5 per hari mulai hari ke-8. Kuota diatur ulang tengah malam waktu Jepang (JST).",
   labels: {
     subscriptions: "Kelola langganan",
     refunds: "Pengembalian dana Google Play",
@@ -30,12 +30,12 @@ export default {
     intro: "Ketentuan ini berlaku untuk paket gratis Lang Notify di Android dan Premium melalui Google Play. Baca sebelum menggunakan aplikasi.",
     sections: [
       ["service", "Layanan dan akun", "Lang Notify menyimpan dan menerjemahkan kata serta menjadwalkan pengingat dengan izin Anda. Verifikasi email untuk membeli atau memulihkan Premium. Rahasiakan informasi masuk."],
-      ["free", "Paket gratis", "Kata hanya disimpan di perangkat tanpa sinkronisasi. Batasnya 50 kata tersimpan dan total 50 penambahan baru. Menghapus kata tidak mengatur ulang jumlah ini. Salin data sebelum menghapus aplikasi atau berganti perangkat."],
-      ["premium", "Premium", "Setelah pembelian terverifikasi, iklan dan batas kata dihapus. Sinkronkan perangkat yang didukung dengan akun yang sama. Gunakan akun Google dan Lang Notify semula untuk pemulihan."],
+      ["free", "Paket gratis", "Kata hanya disimpan di perangkat tanpa sinkronisasi. Batasnya 50 kata tersimpan dan total 50 penambahan baru. Menghapus kata tidak mengatur ulang jumlah ini. Salin data sebelum menghapus aplikasi atau berganti perangkat. Anda dapat menambahkan hingga 20 kata per menit per perangkat."],
+      ["premium", "Premium", "Setelah pembelian terverifikasi, iklan dihapus. Sinkronkan perangkat yang didukung dengan akun yang sama. Gunakan akun Google dan Lang Notify semula untuk pemulihan. Penyimpanan Premium tidak terbatas. Setiap akun dapat menambahkan hingga 20 kata per menit dan 300 per hari. Menghapus kata tidak mengembalikan kuota tersebut."],
       ["billing", "Tagihan dan perpanjangan", "Periksa harga dan periode di Google Play. Biaya bulanan atau tahunan penuh ditagih saat membeli dan setiap perpanjangan otomatis kecuali dibatalkan sebelumnya. Biaya data ditanggung pengguna."],
       ["cancel", "Pembatalan dan akses", "Batalkan melalui Google Play sebelum perpanjangan. Menghapus akun atau aplikasi tidak membatalkan paket. Akses biasanya berlaku sampai akhir periode berbayar. Setelah itu batas gratis berlaku dan perubahan tidak disinkronkan.", "subscriptions"],
       ["refund", "Pengembalian dana", "Pembatalan tidak otomatis mengembalikan dana. Hukum yang berlaku dan aturan Google Play menentukan pengembalian dana.", "refunds"],
-      ["translation", "Terjemahan AI", "Teks dan bahasa dikirim ke OpenAI melalui Supabase. Hindari informasi rahasia dan periksa terjemahan penting. Premium hingga 400 per hari. Batas 30 permintaan per menit berlaku untuk setiap IP, perangkat, dan akun Premium. Entri manual tetap tersedia."],
+      ["translation", "Terjemahan AI", "Teks dan bahasa dikirim ke OpenAI melalui Supabase. Hindari informasi rahasia dan periksa terjemahan penting. Premium hingga 300 per hari. Batas 30 permintaan per menit berlaku untuk setiap IP, perangkat, dan akun Premium. Entri manual tetap tersedia. Batas harian berlaku per instalasi pada paket gratis dan per akun pada Premium. Pengguna gratis dengan IP yang sama berbagi batas 100 terjemahan per hari. Batas harian seluruh layanan adalah 3.000 terjemahan gratis dan 5.000 untuk semua paket digabungkan. Batas ini dapat tercapai sebelum kuota pribadi Anda habis."],
       ["content", "Konten dan penggunaan", "Hak atas konten tetap milik Anda. Gunakan konten yang diizinkan. Dilarang melanggar hak, mengakses tanpa izin, mengakali batas atau mengganggu layanan."],
       ["privacy", "Privasi dan penghapusan", "Baca kebijakan privasi. Hapus akun dan kata di cloud melalui pengaturan atau halaman penghapusan. Penghapusan permanen. Kelola data lokal secara terpisah.", "privacy"],
       ["changes", "Perubahan dan gangguan", "Pemeliharaan atau gangguan dapat menghentikan layanan sementara. Perubahan penting dan tanggal berlaku diumumkan di aplikasi atau situs. Persetujuan diminta jika diperlukan. Hak konsumen tetap berlaku."],

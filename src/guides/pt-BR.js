@@ -1,5 +1,5 @@
 export default {
-  quota: "O plano gratuito permite até 50 traduções por dia nos primeiros 5 dias, incluindo o dia da instalação. A partir do dia 6 são 5 por dia. A contagem reinicia à meia-noite do Japão (JST).",
+  quota: "O plano gratuito permite até 30 traduções por dia nos primeiros 7 dias, incluindo o dia da instalação. A partir do dia 8 são 5 por dia. A contagem reinicia à meia-noite do Japão (JST).",
   labels: {
     subscriptions: "Gerenciar assinaturas",
     refunds: "Reembolsos do Google Play",
@@ -30,12 +30,12 @@ export default {
     intro: "Estes termos se aplicam ao plano gratuito do Lang Notify para Android e ao Premium pelo Google Play. Leia antes de usar o app.",
     sections: [
       ["service", "Serviço e conta", "O Lang Notify salva e traduz palavras e agenda lembretes com sua permissão. Verifique o e-mail para comprar ou restaurar o Premium. Não compartilhe suas credenciais."],
-      ["free", "Plano gratuito", "As palavras ficam no aparelho sem sincronização. O limite é de 50 palavras armazenadas e 50 novos cadastros no total. Excluir não reinicia a contagem. Faça uma cópia antes de desinstalar ou trocar de aparelho."],
-      ["premium", "Premium", "Após a verificação da compra, removemos anúncios e limites de palavras e ativamos a sincronização em aparelhos compatíveis com a mesma conta. Restaure com as contas originais do Google e do Lang Notify."],
+      ["free", "Plano gratuito", "As palavras ficam no aparelho sem sincronização. O limite é de 50 palavras armazenadas e 50 novos cadastros no total. Excluir não reinicia a contagem. Faça uma cópia antes de desinstalar ou trocar de aparelho. Você pode adicionar até 20 palavras por minuto por dispositivo."],
+      ["premium", "Premium", "Após a verificação da compra, removemos anúncios e ativamos a sincronização em aparelhos compatíveis com a mesma conta. Restaure com as contas originais do Google e do Lang Notify. No Premium, o armazenamento é ilimitado. Cada conta pode adicionar até 20 palavras por minuto e 300 por dia. Excluir uma palavra não devolve essa cota."],
       ["billing", "Pagamento e renovação", "Confira o valor e o período no Google Play. A cobrança mensal ou anual integral ocorre na compra e a cada renovação automática, salvo cancelamento prévio. Custos de dados são por sua conta."],
       ["cancel", "Cancelamento e acesso", "Cancele no Google Play antes da renovação. Excluir a conta ou o app não cancela o plano. Em geral o acesso continua até o fim do período pago. Depois voltam os limites gratuitos e as alterações deixam de ser sincronizadas.", "subscriptions"],
       ["refund", "Reembolsos", "O cancelamento não gera reembolso automático. Aplicam-se a legislação vigente e as regras do Google Play.", "refunds"],
-      ["translation", "Tradução por IA", "Enviamos o texto e os idiomas à OpenAI via Supabase. Evite dados confidenciais e confira traduções importantes. O Premium permite até 400 por dia. Cada IP, aparelho e conta Premium tem limite de 30 solicitações por minuto. É possível digitar manualmente."],
+      ["translation", "Tradução por IA", "Enviamos o texto e os idiomas à OpenAI via Supabase. Evite dados confidenciais e confira traduções importantes. O Premium permite até 300 por dia. Cada IP, aparelho e conta Premium tem limite de 30 solicitações por minuto. É possível digitar manualmente. O limite diário é por instalação no plano gratuito e por conta no Premium. O plano gratuito permite 100 traduções por dia no total por IP. Em todo o serviço, são até 3.000 traduções gratuitas e 5.000 somando todos os planos por dia. Esses limites podem impedir o uso de toda a sua cota."],
       ["content", "Conteúdo e uso", "Seus direitos são mantidos. Use apenas conteúdo autorizado. É proibido violar direitos, acessar sem permissão, contornar limites ou prejudicar o serviço."],
       ["privacy", "Privacidade e exclusão", "Consulte a política de privacidade. Exclua sua conta e palavras na nuvem nas configurações ou na página de exclusão. A ação é definitiva. Gerencie dados locais separadamente.", "privacy"],
       ["changes", "Mudanças e interrupções", "Manutenção ou falhas podem interromper o serviço. Informaremos mudanças importantes e datas no app ou site e pediremos consentimento quando necessário. Seus direitos de consumidor são preservados."],
