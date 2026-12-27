@@ -88,7 +88,8 @@ function renderPrivacyPage(template, locale, text) {
   const sections = text.sections.map((heading, index) => {
     let paragraph = escapeHtml(text.sectionText[index]);
     if (index === 7) paragraph += ` <a href="mailto:nekoribocchi@gmail.com">nekoribocchi@gmail.com</a>`;
-    return `<section><h2>${index + 1}. ${escapeHtml(heading)}</h2><p>${paragraph}</p></section>`;
+    const details = index === 0 ? `<p>${escapeHtml(text.usageDetails)}</p>` : "";
+    return `<section><h2>${index + 1}. ${escapeHtml(heading)}</h2><p>${paragraph}</p>${details}</section>`;
   }).join("\n");
   return setElement(html, "policy-sections", sections);
 }

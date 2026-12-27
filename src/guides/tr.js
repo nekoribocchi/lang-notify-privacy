@@ -1,5 +1,5 @@
 export default {
-  quota: "Ücretsiz planda kurulum günü dahil ilk 5 gün günde en fazla 50, 6. günden itibaren günde 5 çeviri yapılabilir. Kota Japonya saatiyle (JST) gece yarısı yenilenir.",
+  quota: "Ücretsiz planda kurulum günü dahil ilk 7 gün günde en fazla 30, 8. günden itibaren günde 5 çeviri yapılabilir. Kota Japonya saatiyle (JST) gece yarısı yenilenir.",
   labels: {
     subscriptions: "Abonelikleri yönet",
     refunds: "Google Play geri ödemeleri",
@@ -30,12 +30,12 @@ export default {
     intro: "Bu koşullar Android için Lang Notify ücretsiz planı ve Google Play üzerinden sunulan Premium için geçerlidir. Kullanmadan önce okuyun.",
     sections: [
       ["service", "Hizmet ve hesap", "Lang Notify kelimeleri kaydeder, çevirir ve izninizle hatırlatıcı planlar. Premium satın alma ve geri yükleme için e-postanızı doğrulayın. Giriş bilgilerinizi paylaşmayın."],
-      ["free", "Ücretsiz plan", "Kelimeler yalnız cihazda kalır. En fazla 50 kelime saklayabilir ve toplam 50 yeni kayıt yapabilirsiniz. Silmek sayacı sıfırlamaz. Cihaz değiştirmeden veya uygulamayı kaldırmadan önce yedek alın."],
-      ["premium", "Premium", "Satın alma doğrulanınca reklamlar ve kelime sınırı kalkar. Aynı hesapla desteklenen cihazları eşitleyebilirsiniz. Geri yükleme için ilk Google ve Lang Notify hesaplarını kullanın."],
+      ["free", "Ücretsiz plan", "Kelimeler yalnız cihazda kalır. En fazla 50 kelime saklayabilir ve toplam 50 yeni kayıt yapabilirsiniz. Silmek sayacı sıfırlamaz. Cihaz değiştirmeden veya uygulamayı kaldırmadan önce yedek alın. Cihaz başına dakikada en fazla 20 kelime ekleyebilirsiniz."],
+      ["premium", "Premium", "Satın alma doğrulanınca reklamlar kalkar. Aynı hesapla desteklenen cihazları eşitleyebilirsiniz. Geri yükleme için ilk Google ve Lang Notify hesaplarını kullanın. Premium’da saklanan kelime sayısı sınırsızdır. Hesap başına dakikada en fazla 20, günde 300 kelime ekleyebilirsiniz. Silmek kullanılan hakkı geri getirmez."],
       ["billing", "Ücret ve yenileme", "Google Play’de fiyat ve dönemi kontrol edin. Aylık veya yıllık tutarın tamamı satın alırken ve önceden iptal edilmedikçe her otomatik yenilemede alınır. Veri ücretleri size aittir."],
       ["cancel", "İptal ve erişim", "Yenilemeden önce Google Play’de iptal edin. Hesabı veya uygulamayı silmek yeterli değildir. Erişim genelde ödenen dönem bitene kadar sürer. Ardından ücretsiz sınırlar geçerli olur ve değişiklikler eşitlenmez.", "subscriptions"],
       ["refund", "Geri ödeme", "İptalle otomatik geri ödeme yapılmaz. Geçerli hukuk ve Google Play kuralları uygulanır.", "refunds"],
-      ["translation", "Yapay zekâ çevirisi", "Metin ve diller Supabase üzerinden OpenAI’a iletilir. Gizli bilgi girmeyin ve önemli çevirileri kontrol edin. Premium günde en fazla 400 çeviri sunar. IP, cihaz ve Premium hesabı başına dakikada 30 istek sınırı uygulanır. Elle giriş mümkündür."],
+      ["translation", "Yapay zekâ çevirisi", "Metin ve diller Supabase üzerinden OpenAI’a iletilir. Gizli bilgi girmeyin ve önemli çevirileri kontrol edin. Premium günde en fazla 300 çeviri sunar. IP, cihaz ve Premium hesabı başına dakikada 30 istek sınırı uygulanır. Elle giriş mümkündür. Günlük sınır ücretsiz planda kurulum, Premium’da hesap başına uygulanır. Aynı IP adresindeki ücretsiz kullanıcılar günlük 100 çevirilik kotayı paylaşır. Hizmet genelinde günlük sınır ücretsiz plan için 3.000, tüm planlar birlikte 5.000 çeviridir. Kişisel kotanız dolmadan bu sınırlara ulaşılabilir."],
       ["content", "İçerik ve kullanım", "Haklarınız sizde kalır. Yalnızca izinli içerik kullanın. Hak ihlali, izinsiz erişim, sınırları aşma ve hizmeti aksatma yasaktır."],
       ["privacy", "Gizlilik ve silme", "Gizlilik politikasını inceleyin. Hesap ve buluttaki kelimeler ayarlardan veya silme sayfasından kalıcı olarak silinebilir. Yerel verileri ayrıca yönetin.", "privacy"],
       ["changes", "Kesintiler ve değişiklikler", "Bakım veya arıza hizmeti kesintiye uğratabilir. Önemli değişiklikleri ve tarihleri uygulamada veya sitede duyurur, gerekirse onay alırız. Tüketici haklarınız korunur."],

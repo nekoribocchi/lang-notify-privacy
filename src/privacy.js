@@ -38,6 +38,7 @@ function renderPolicy() {
       paragraph.textContent = text.sectionText[index];
     }
     section.append(paragraph);
+    if (index === 0) section.append(makeElement("p", text.usageDetails));
     sections.append(section);
   });
 }

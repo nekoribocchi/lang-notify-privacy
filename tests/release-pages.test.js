@@ -10,10 +10,13 @@ test("all privacy and account pages describe the current local word limit", () =
   assert.equal(localeOrder.length, 13);
   for (const locale of localeOrder) {
     const t = translations[locale];
-    for (const copy of [t.cardText[1], t.sectionText[0]]) {
+    for (const copy of [t.warnings.at(-1), t.cardText[1], t.sectionText[0]]) {
       assert.match(copy, /50/, locale);
+      assert.doesNotMatch(copy, /50.{0,30}(AI|IA|KI)/, locale);
       assert.doesNotMatch(copy, /60/, locale);
     }
+    assert.match(t.usageDetails, /Supabase/, locale);
+    assert.match(t.usageDetails, /IP/, locale);
     assert.match(t.sectionText[2], /OpenAI/, locale);
   }
 });
@@ -32,12 +35,14 @@ test("terms and help explain renewal, support and cancellation without a login",
       }
       assert.match(page, /href="[^"]*terms\.html"/);
       assert.match(page, /href="[^"]*support\.html"/);
+      if (name === "privacy") assert.ok(page.includes(translations[lang].usageDetails));
       if (name === "terms" || name === "support") {
         assert.match(page, /mailto:nekoribocchi@gmail\.com/);
         assert.match(page, /https:\/\/play.google.com\/store\/account\/subscriptions/);
         assert.match(page, /answer\/2479637/);
         if (name === "terms") {
-          assert.match(page, /400/);
+          assert.doesNotMatch(page, /400/);
+          assert.match(page, /300/);
           assert.match(page, /30/);
           if (lang === "ja" || lang === "en") assert.match(page, /自動更新|renews automatically/);
         }
@@ -63,8 +68,17 @@ test("Android guide links resolve in all 13 languages and email opens a draft", 
   assert.deepEqual(Object.keys(documents), localeOrder);
   for (const [lang, pages] of Object.entries(documents)) {
     const { terms, support, quota, labels } = pages;
-    assert.match(quota, /50/);
-    assert.equal(quota.replace("50", "").match(/5/g)?.length, 2);
+    assert.match(quota, /30/);
+    assert.match(quota, /7/);
+    assert.match(quota, /5/);
+    assert.doesNotMatch(quota, /50/);
+    const sections = Object.fromEntries(terms.sections.map(([id, , copy]) => [id, copy]));
+    assert.match(sections.free, /20/);
+    assert.match(sections.premium, /20/);
+    assert.match(sections.premium, /300/);
+    assert.match(sections.translation, /100/);
+    assert.match(sections.translation, /3[,. ]000/);
+    assert.match(sections.translation, /5[,. ]000/);
     assert.match(quota, /JST/);
     for (const [key, doc] of Object.entries({ terms, support })) {
       const file = resolve(lang === "en" ? "." : localePath(lang), key + ".html");

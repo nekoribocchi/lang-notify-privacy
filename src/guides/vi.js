@@ -1,5 +1,5 @@
 export default {
-  quota: "Gói miễn phí cho phép tối đa 50 lượt dịch mỗi ngày trong 5 ngày đầu, kể cả ngày cài đặt. Từ ngày thứ 6 là 5 lượt mỗi ngày. Hạn mức được đặt lại vào nửa đêm giờ Nhật Bản (JST).",
+  quota: "Gói miễn phí cho phép tối đa 30 lượt dịch mỗi ngày trong 7 ngày đầu, kể cả ngày cài đặt. Từ ngày thứ 8 là 5 lượt mỗi ngày. Hạn mức được đặt lại vào nửa đêm giờ Nhật Bản (JST).",
   labels: {
     subscriptions: "Quản lý gói đăng ký",
     refunds: "Hoàn tiền trên Google Play",
@@ -30,12 +30,12 @@ export default {
     intro: "Điều khoản này áp dụng cho gói miễn phí của Lang Notify trên Android và Premium qua Google Play. Vui lòng đọc trước khi dùng.",
     sections: [
       ["service", "Dịch vụ và tài khoản", "Lang Notify giúp lưu, dịch từ và đặt lời nhắc khi được cấp quyền. Xác minh email để mua hoặc khôi phục Premium. Giữ kín thông tin đăng nhập."],
-      ["free", "Gói miễn phí", "Từ chỉ lưu trên máy và không đồng bộ. Giới hạn 50 từ lưu và tổng cộng 50 lần thêm mới. Xóa từ không đặt lại số lần thêm. Hãy sao lưu trước khi gỡ ứng dụng hoặc đổi máy."],
-      ["premium", "Premium", "Sau khi xác minh giao dịch, quảng cáo và giới hạn từ được gỡ bỏ. Đồng bộ trên thiết bị hỗ trợ dùng cùng tài khoản. Khôi phục bằng tài khoản Google và Lang Notify ban đầu."],
+      ["free", "Gói miễn phí", "Từ chỉ lưu trên máy và không đồng bộ. Giới hạn 50 từ lưu và tổng cộng 50 lần thêm mới. Xóa từ không đặt lại số lần thêm. Hãy sao lưu trước khi gỡ ứng dụng hoặc đổi máy. Bạn có thể thêm tối đa 20 từ mỗi phút trên mỗi thiết bị."],
+      ["premium", "Premium", "Sau khi xác minh giao dịch, quảng cáo được gỡ bỏ. Đồng bộ trên thiết bị hỗ trợ dùng cùng tài khoản. Khôi phục bằng tài khoản Google và Lang Notify ban đầu. Premium không giới hạn số từ lưu. Mỗi tài khoản có thể thêm tối đa 20 từ mỗi phút và 300 từ mỗi ngày. Xóa từ không hoàn lại lượt thêm."],
       ["billing", "Phí và gia hạn", "Kiểm tra giá và kỳ hạn trên Google Play. Toàn bộ phí tháng hoặc năm được thu khi mua và mỗi lần tự động gia hạn trừ khi hủy trước. Bạn chịu phí dữ liệu."],
       ["cancel", "Hủy và quyền truy cập", "Hủy trên Google Play trước khi gia hạn. Xóa tài khoản hoặc ứng dụng không hủy gói. Thường bạn được dùng đến hết kỳ đã trả. Sau đó giới hạn miễn phí áp dụng và thay đổi không còn được đồng bộ.", "subscriptions"],
       ["refund", "Hoàn tiền", "Hủy gói không tự động hoàn tiền. Áp dụng luật hiện hành và quy định Google Play.", "refunds"],
-      ["translation", "Dịch bằng AI", "Văn bản và ngôn ngữ được gửi tới OpenAI qua Supabase. Tránh nhập thông tin mật và kiểm tra bản dịch quan trọng. Premium tối đa 400 lượt mỗi ngày. Mỗi IP, thiết bị và tài khoản Premium được gửi tối đa 30 yêu cầu mỗi phút. Bạn có thể nhập thủ công."],
+      ["translation", "Dịch bằng AI", "Văn bản và ngôn ngữ được gửi tới OpenAI qua Supabase. Tránh nhập thông tin mật và kiểm tra bản dịch quan trọng. Premium tối đa 300 lượt mỗi ngày. Mỗi IP, thiết bị và tài khoản Premium được gửi tối đa 30 yêu cầu mỗi phút. Bạn có thể nhập thủ công. Giới hạn hằng ngày áp dụng cho từng lần cài đặt ở gói miễn phí và từng tài khoản ở Premium. Người dùng miễn phí cùng địa chỉ IP chia sẻ hạn mức 100 lượt dịch mỗi ngày. Toàn dịch vụ có giới hạn mỗi ngày là 3.000 lượt dịch miễn phí và 5.000 lượt cho tất cả các gói cộng lại. Bạn có thể gặp các giới hạn này trước khi hết hạn mức cá nhân."],
       ["content", "Nội dung và sử dụng", "Bạn giữ các quyền của mình. Chỉ dùng nội dung được phép. Cấm vi phạm quyền, truy cập trái phép, lách giới hạn hoặc gây gián đoạn dịch vụ."],
       ["privacy", "Quyền riêng tư và xóa dữ liệu", "Xem chính sách quyền riêng tư. Bạn có thể xóa vĩnh viễn tài khoản và từ trên đám mây trong cài đặt hoặc trên trang xóa. Quản lý riêng dữ liệu trên máy.", "privacy"],
       ["changes", "Thay đổi và gián đoạn", "Bảo trì hoặc sự cố có thể làm gián đoạn dịch vụ. Thay đổi quan trọng và ngày hiệu lực sẽ được thông báo trong ứng dụng hoặc trên trang web. Chúng tôi xin phép khi cần. Quyền người tiêu dùng được bảo đảm."],
