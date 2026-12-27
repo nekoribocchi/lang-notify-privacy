@@ -15,6 +15,7 @@ export default {
     title: "Yardım ve iletişim",
     intro: "Bir soru seçin. Yardıma ihtiyacınız varsa bize yazın.",
     sections: [
+      ["login", "1.0.24 sürümünde oturum açma değişikliği", "Lang Notify uygulamasını Google Play’de 1.0.24 veya daha yeni bir sürüme güncelleyin. Parolayla oturum açma sona eriyor. Ayarlar’da Plan ve hesap bölümünü açın, Oturum aç’a dokunun ve mevcut e-posta adresinize gönderilen 8 haneli kodu girin. Eşitlenen kelimeleriniz ve Premium aynı hesapta kalır. E-postanıza erişemiyorsanız aşağıdan bize ulaşın."],
       ["reminders", "Hatırlatıcılar neden gelmiyor?", "Android’de Lang Notify bildirimlerine izin verin. Uygulamada kelime hatırlatıcılarını açın, saatleri ve en az bir kelimenin etkin olduğunu kontrol edin."],
       ["translation", "Yapay zekâ çevirisi neden çalışmıyor?", "Bağlantı ve dilleri kontrol edin. Peş peşe istek gönderdiyseniz bekleyin. Anlamı elle de girebilirsiniz."],
       ["words", "Neden kelime ekleyemiyorum?", "Silmek ücretsiz toplam kayıt sayısını azaltmaz. Kayıtlı kelimeleri düzenleyebilirsiniz."],

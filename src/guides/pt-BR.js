@@ -15,6 +15,7 @@ export default {
     title: "Ajuda e contato",
     intro: "Escolha uma pergunta. Se precisar de mais ajuda, envie um e-mail.",
     sections: [
+      ["login", "Mudança no login a partir da versão 1.0.24", "Atualize o Lang Notify para a versão 1.0.24 ou mais recente no Google Play. O login com senha será encerrado. Em Configurações, abra Plano e conta, toque em Entrar e digite o código de 8 dígitos enviado ao seu e-mail habitual. Suas palavras sincronizadas e o Premium continuam na mesma conta. Se não tiver acesso ao e-mail, entre em contato abaixo."],
       ["reminders", "Por que não recebo lembretes?", "Permita as notificações do Lang Notify no Android. Ative os lembretes nas configurações do app e confira os horários e se há palavras com avisos ativos."],
       ["translation", "Por que a tradução por IA não funciona?", "Confira a conexão e os idiomas. Se fez vários pedidos seguidos, aguarde um pouco. Você pode digitar o significado."],
       ["words", "Por que não consigo adicionar outra palavra?", "Excluir palavras não reduz o número total de cadastros gratuitos. Você ainda pode editar as palavras salvas."],

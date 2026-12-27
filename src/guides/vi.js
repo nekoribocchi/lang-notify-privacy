@@ -15,6 +15,7 @@ export default {
     title: "Trợ giúp và liên hệ",
     intro: "Chọn câu hỏi. Nếu vẫn cần trợ giúp, hãy gửi email cho chúng tôi.",
     sections: [
+      ["login", "Thay đổi cách đăng nhập từ phiên bản 1.0.24", "Cập nhật Lang Notify lên phiên bản 1.0.24 trở lên trên Google Play. Tính năng đăng nhập bằng mật khẩu sẽ ngừng hoạt động. Trong Cài đặt, mở Gói và tài khoản, chọn Đăng nhập và nhập mã 8 chữ số được gửi đến email đã đăng ký. Các từ đã đồng bộ và Premium vẫn có trên cùng tài khoản. Nếu không truy cập được email, hãy liên hệ với chúng tôi bên dưới."],
       ["reminders", "Tại sao tôi không nhận được lời nhắc?", "Cho phép Lang Notify gửi thông báo trên Android. Bật nhắc từ trong cài đặt ứng dụng, kiểm tra khung giờ và đảm bảo có từ đã bật nhắc."],
       ["translation", "Tại sao tôi không dịch được bằng AI?", "Kiểm tra kết nối và ngôn ngữ. Nếu vừa gửi nhiều yêu cầu, hãy đợi một chút. Bạn vẫn có thể tự nhập nghĩa."],
       ["words", "Tại sao xóa từ rồi vẫn không thêm được?", "Xóa từ không làm giảm tổng số lần thêm từ miễn phí. Bạn vẫn có thể sửa từ đã lưu."],

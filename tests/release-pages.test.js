@@ -99,7 +99,8 @@ test("Android guide links resolve in all 13 languages and email opens a draft", 
       assert.match(email.searchParams.get("subject"), /Lang Notify/);
       if (key === "support") {
         assert.match(email.searchParams.get("body"), /Android/);
-        assert.equal(page.match(/<summary>/g).length, 8);
+        assert.equal(page.match(/<summary>/g).length, 9);
+        assert.match(page, /1\.0\.24/);
         assert.ok(page.includes(labels.guidance));
         assert.ok(email.searchParams.get("body").includes(labels.template[0]));
         if (lang === "ja" || lang === "en") {
