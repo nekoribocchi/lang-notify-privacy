@@ -15,7 +15,7 @@ export default {
     title: "Help and contact",
     intro: "Choose a question to see what to try. If you still need help, you can email us below.",
     sections: [
-      ["login", "Sign-in changes in version 1.0.24", "Update Lang Notify to version 1.0.24 or later in Google Play. Password sign-in is ending. In Settings, open Plan and account, tap Sign in and enter the 8-digit code sent to your existing email address. Your synced words and Premium stay with the same account. If you can’t access that email, contact us below."],
+      ["login", "Sign-in changes in version 1.0.25", "Update Lang Notify to version 1.0.25 or later in Google Play. Password sign-in is ending. In Settings, open Plan and account, tap Sign in and enter the 6-digit code sent to your existing email address. Your synced words and Premium stay with the same account. If you can’t access that email, contact us below."],
       ["reminders", "Why am I missing word reminders?", "Allow notifications for Lang Notify in Android settings. In Lang Notify, open Settings and turn on Word reminders. Check the reminder hours and make sure at least one saved word has reminders turned on."],
       ["translation", "Why is AI translation unavailable?", "Check your connection and language selection. If you made several requests in a row, wait a little and try again. You can still type a meaning yourself."],
       ["words", "Why can’t I add a word after deleting one?", "The free plan limits both the words you keep and the total number of new words you save. Deleting a word does not reset that total. You can still edit saved words."],

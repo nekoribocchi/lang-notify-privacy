@@ -15,7 +15,7 @@ export default {
     title: "Bantuan dan kontak",
     intro: "Pilih pertanyaan. Jika masih perlu bantuan, kirim email kepada kami.",
     sections: [
-      ["login", "Perubahan cara masuk mulai versi 1.0.24", "Perbarui Lang Notify ke versi 1.0.24 atau lebih baru di Google Play. Login dengan kata sandi akan dihentikan. Di Setelan, buka Paket dan akun, pilih Masuk, lalu masukkan kode 8 digit yang dikirim ke alamat email Anda yang sudah terdaftar. Kata yang disinkronkan dan Premium tetap tersedia di akun yang sama. Jika tidak dapat mengakses email tersebut, hubungi kami di bawah."],
+      ["login", "Perubahan cara masuk mulai versi 1.0.25", "Perbarui Lang Notify ke versi 1.0.25 atau lebih baru di Google Play. Login dengan kata sandi akan dihentikan. Di Setelan, buka Paket dan akun, pilih Masuk, lalu masukkan kode 6 digit yang dikirim ke alamat email Anda yang sudah terdaftar. Kata yang disinkronkan dan Premium tetap tersedia di akun yang sama. Jika tidak dapat mengakses email tersebut, hubungi kami di bawah."],
       ["reminders", "Mengapa pengingat tidak muncul?", "Izinkan notifikasi Lang Notify di Android. Aktifkan pengingat kata di pengaturan aplikasi, periksa jadwal dan pastikan ada kata dengan pengingat aktif."],
       ["translation", "Mengapa terjemahan AI tidak tersedia?", "Periksa koneksi dan bahasa. Jika baru mengirim banyak permintaan, tunggu sebentar. Anda tetap dapat mengetik arti kata."],
       ["words", "Mengapa saya tidak bisa menambah kata?", "Menghapus kata tidak mengurangi jumlah total pendaftaran gratis. Kata tersimpan masih dapat diedit."],
