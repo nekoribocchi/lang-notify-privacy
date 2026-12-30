@@ -15,7 +15,7 @@ export default {
     title: "Hilfe und Kontakt",
     intro: "Wähle eine Frage aus. Falls du weitere Hilfe brauchst, schreib uns eine E-Mail.",
     sections: [
-      ["login", "Neue Anmeldung ab Version 1.0.24", "Aktualisiere Lang Notify in Google Play auf Version 1.0.24 oder neuer. Die Anmeldung mit Passwort endet. Wähle in den Einstellungen unter Plan und Konto die Anmeldung und gib den 8-stelligen Code ein, den du an deine bisherige E-Mail-Adresse erhältst. Deine synchronisierten Wörter und Premium bleiben im selben Konto erhalten. Wenn du keinen Zugriff auf die E-Mail-Adresse hast, wende dich an uns."],
+      ["login", "Neue Anmeldung ab Version 1.0.25", "Aktualisiere Lang Notify in Google Play auf Version 1.0.25 oder neuer. Die Anmeldung mit Passwort endet. Wähle in den Einstellungen unter Plan und Konto die Anmeldung und gib den 6-stelligen Code ein, den du an deine bisherige E-Mail-Adresse erhältst. Deine synchronisierten Wörter und Premium bleiben im selben Konto erhalten. Wenn du keinen Zugriff auf die E-Mail-Adresse hast, wende dich an uns."],
       ["reminders", "Warum fehlen Erinnerungen?", "Erlaube Benachrichtigungen für Lang Notify in Android. Aktiviere die Worterinnerungen in der App. Prüfe die Zeiten und aktiviere mindestens ein Wort."],
       ["translation", "Warum funktioniert die KI-Übersetzung nicht?", "Prüfe Verbindung und Sprachen. Warte nach mehreren schnellen Anfragen kurz. Du kannst Bedeutungen von Hand eingeben."],
       ["words", "Warum kann ich kein Wort mehr hinzufügen?", "Löschen verringert die Gesamtzahl der kostenlosen Einträge nicht. Gespeicherte Wörter lassen sich weiterhin bearbeiten."],
